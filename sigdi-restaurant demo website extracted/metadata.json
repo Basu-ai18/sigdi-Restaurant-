@@ -1,0 +1,7 @@
+{
+  "name": "Sigdi Restaurant - Authentic Indian Flavors",
+  "description": "A premium, modern restaurant website for Sigdi, featuring authentic Indian cuisine with a contemporary charcoal and copper dark theme. Includes an interactive menu, reservation system, and AI-powered dish recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
